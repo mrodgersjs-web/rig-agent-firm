@@ -1,0 +1,1 @@
+- 2026-11-29 19:59 merged @{u} 19bbdf3, kept on-push rig-lattice (conductor sync-back, APPROVE syncback-1129c-rig-agent-firm)
