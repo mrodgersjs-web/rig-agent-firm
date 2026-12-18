@@ -1,6 +1,6 @@
 {
   "agent": "builder",
-  "checked_at": "2026-12-17T23:27:22Z",
+  "checked_at": "2026-12-18T04:42:46Z",
   "checks": [
     {
       "detail": "scripts/smoke.sh exists on main and is executable",
