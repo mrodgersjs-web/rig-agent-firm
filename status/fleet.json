@@ -1,6 +1,6 @@
 {
   "agent": "fleet",
-  "checked_at": "2026-12-23T16:24:25Z",
+  "checked_at": "2026-12-23T21:51:37Z",
   "checks": [
     {
       "detail": "scripts/smoke.sh exists on main and is executable",
