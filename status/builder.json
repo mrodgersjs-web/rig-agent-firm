@@ -1,6 +1,6 @@
 {
   "agent": "builder",
-  "checked_at": "2026-12-29T22:37:27Z",
+  "checked_at": "2026-12-30T03:19:43Z",
   "checks": [
     {
       "detail": "scripts/smoke.sh exists on main and is executable",
@@ -15,15 +15,15 @@
       "url": "https://github.com/mrodgersjs-web/rigforge/blob/main/scripts/smoke.sh"
     },
     {
-      "detail": "latest smoke.yml run on main concluded failure",
-      "ok": false,
+      "detail": "latest smoke.yml run on main succeeded 3.6h ago (limit 168h)",
+      "ok": true,
       "params": {
         "workflow": "smoke.yml"
       },
-      "sha": "9d8359932799f541c86f3e2cfb836188ee7b8a9e",
-      "timestamp": "2026-11-30T00:15:08Z",
+      "sha": "e00242d953a8ee4f79fe76b989aa0c2928c4e093",
+      "timestamp": "2026-12-29T23:44:57Z",
       "type": "workflow_success",
-      "url": "https://github.com/mrodgersjs-web/rigforge/actions/runs/46327726584"
+      "url": "https://github.com/mrodgersjs-web/rigforge/actions/runs/52639365785"
     },
     {
       "detail": "latest release v1.1.0 published 2026-10-20T08:02:36Z",
@@ -36,14 +36,14 @@
     }
   ],
   "default_branch": "main",
-  "evidence_at": "2026-11-30T00:15:08Z",
+  "evidence_at": "2026-12-29T23:44:57Z",
   "invariant": "scripts/smoke.sh is executable on the default branch and the latest smoke.yml run on it succeeded inside the SLA window; a release is published",
-  "invariant_result": "ok: scripts/smoke.sh exists on main and is executable; FAIL: latest smoke.yml run on main concluded failure; ok: latest release v1.1.0 published 2026-10-20T08:02:36Z",
+  "invariant_result": "ok: scripts/smoke.sh exists on main and is executable; ok: latest smoke.yml run on main succeeded 3.6h ago (limit 168h); ok: latest release v1.1.0 published 2026-10-20T08:02:36Z",
   "owner": "mrodgersjs-web",
   "repo": "rigforge",
   "role": "Provide the build and proof scaffolding every studio uses. Package-first, deterministic, and reproducible across Python 3.11+ environments.",
-  "run_url": "https://github.com/mrodgersjs-web/rigforge/actions/runs/46327726584",
+  "run_url": "https://github.com/mrodgersjs-web/rigforge/actions/runs/52639365785",
   "schema_version": 2,
-  "sha": "9d8359932799f541c86f3e2cfb836188ee7b8a9e",
-  "status": "offline"
+  "sha": "e00242d953a8ee4f79fe76b989aa0c2928c4e093",
+  "status": "online"
 }
